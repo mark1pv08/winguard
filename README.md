@@ -1,2 +1,2 @@
 # winguard
-Engeneering´s project of Eletrical
+Electrical Engineering Project
